@@ -2,3 +2,4 @@ pandas
 scikit-learn
 matplotlib
 python-dotenv
+streamlit
